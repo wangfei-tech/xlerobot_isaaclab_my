@@ -1,3 +1,15 @@
+# Notes
+
+This repository primarily migrates https://github.com/kabilankb/xlerobot_isaaclab-
+
+## How to clone this repository?
+```
+git lfs install
+git clone https://github.com/wangfei-tech/xlerobot_isaaclab_my.git
+cd xlerobot_isaaclab_my
+git lfs pull
+```
+
 # XLeRobot IsaacLab
 
 Standalone IsaacLab extension for the XLeRobot dual-arm mobile manipulator with keyboard and gamepad teleoperation.
